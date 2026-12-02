@@ -39,7 +39,7 @@
         <IsComment>false</IsComment>
       </Samenstellingpositie>
     </Samenstellingspecificatie>
-    <IngedientenDeclaratie>Vitamine, Capsulewand (Hydroxypropylmethylcellulose), Rijstconcentraat.</IngedientenDeclaratie>
+    <IngedientenDeclaratie>Vitamine, Capsulewand (Hydroxypropylmethylcellulose), Rijstzetmeel.</IngedientenDeclaratie>
     <Ingredientenspecificatie>
       <Ingredientenpositie>
         <Naam>Vitamine</Naam>
@@ -75,7 +75,7 @@
         <IsComment>false</IsComment>
       </Ingredientenpositie>
       <Ingredientenpositie>
-        <Naam>Rijstconcentraat</Naam>
+        <Naam>Rijstzetmeel</Naam>
         <Hoeveelheid></Hoeveelheid>
         <Info1></Info1>
         <Info2></Info2>
@@ -55580,8 +55580,8 @@
     <CombiNr1>0</CombiNr1>
     <Combinr2>0</Combinr2>
     <CombinedDescriptionHtml></CombinedDescriptionHtml>
-    <VoorraadstatusCode>1</VoorraadstatusCode>
-    <VoorraadstatusToelichting>beperkt op voorraad</VoorraadstatusToelichting>
+    <VoorraadstatusCode>0</VoorraadstatusCode>
+    <VoorraadstatusToelichting>niet op voorraad</VoorraadstatusToelichting>
   </Product>
   <Product>
     <Artikelnummer>6190</Artikelnummer>
