@@ -56048,8 +56048,8 @@
     <CombiNr1>0</CombiNr1>
     <Combinr2>0</Combinr2>
     <CombinedDescriptionHtml></CombinedDescriptionHtml>
-    <VoorraadstatusCode>2</VoorraadstatusCode>
-    <VoorraadstatusToelichting>ruim op voorraad</VoorraadstatusToelichting>
+    <VoorraadstatusCode>1</VoorraadstatusCode>
+    <VoorraadstatusToelichting>beperkt op voorraad</VoorraadstatusToelichting>
   </Product>
   <Product>
     <Artikelnummer>1108</Artikelnummer>
@@ -57418,8 +57418,8 @@
     <CombiNr1>0</CombiNr1>
     <Combinr2>0</Combinr2>
     <CombinedDescriptionHtml></CombinedDescriptionHtml>
-    <VoorraadstatusCode>2</VoorraadstatusCode>
-    <VoorraadstatusToelichting>ruim op voorraad</VoorraadstatusToelichting>
+    <VoorraadstatusCode>1</VoorraadstatusCode>
+    <VoorraadstatusToelichting>beperkt op voorraad</VoorraadstatusToelichting>
   </Product>
   <Product>
     <Artikelnummer>6709</Artikelnummer>
@@ -57911,8 +57911,8 @@
     <CombiNr1>0</CombiNr1>
     <Combinr2>0</Combinr2>
     <CombinedDescriptionHtml></CombinedDescriptionHtml>
-    <VoorraadstatusCode>2</VoorraadstatusCode>
-    <VoorraadstatusToelichting>ruim op voorraad</VoorraadstatusToelichting>
+    <VoorraadstatusCode>1</VoorraadstatusCode>
+    <VoorraadstatusToelichting>beperkt op voorraad</VoorraadstatusToelichting>
   </Product>
   <Product>
     <Artikelnummer>6520</Artikelnummer>
@@ -65195,6 +65195,119 @@ Bevat: mosterd.&lt;br /&gt;Bevat niet: tarwe, gluten, soja, melk, ei, vis, schaa
     <LabelUrlSmall>https://images.vitortho.nl/rel/labels/320/LBL8942.jpg</LabelUrlSmall>
     <LabelUrlMedium>https://images.vitortho.nl/rel/labels/1440/LBL8942.jpg</LabelUrlMedium>
     <LabelUrlLarge>https://images.vitortho.nl/rel/labels/2560/LBL8942.jpg</LabelUrlLarge>
+    <Combinatieproduct>false</Combinatieproduct>
+    <CombiNr1>0</CombiNr1>
+    <Combinr2>0</Combinr2>
+    <CombinedDescriptionHtml></CombinedDescriptionHtml>
+    <VoorraadstatusCode>2</VoorraadstatusCode>
+    <VoorraadstatusToelichting>ruim op voorraad</VoorraadstatusToelichting>
+  </Product>
+  <Product>
+    <Artikelnummer>6522</Artikelnummer>
+    <Categorie>Mineralen</Categorie>
+    <Merk>VitOrtho</Merk>
+    <Produktnaam>Magtein Magnesium L-Threonaat</Produktnaam>
+    <Indicaties></Indicaties>
+    <Geschiktvoor></Geschiktvoor>
+    <Bewaaradvies>Koel (maar niet in de koelkast), droog en buiten bereik van kinderen bewaren.</Bewaaradvies>
+    <Waarschuwingen>Uitsluitend bestemd voor volwassenen, met uitzondering van zwangere vrouwen en vrouwen die borstvoeding geven.  Raadpleeg uw gezondheidsprofessional, arts of apotheker bij zwangerschap, borstvoeding, medicijngebruik of onduidelijkheden.</Waarschuwingen>
+    <Gebruiksadvies>3 vegicaps per dag, bij voorkeur 1 vegicap ‘s morgens en 2 vegicaps 2 uur voor het slapen gaan, tenzij anders voorgeschreven door arts of therapeut.</Gebruiksadvies>
+    <Verpakkingsinfo></Verpakkingsinfo>
+    <Bijzonderheden>Mineraalpreparaat. Natuurlijke variaties in kleur en geur van dit product zijn mogelijk. Magtein® is een geregistreerd handelsmerk van ThreoTech LLC.</Bijzonderheden>
+    <Aantal>90</Aantal>
+    <Vorm>vegicaps</Vorm>
+    <Zindex></Zindex>
+    <Gtin>8717056143460</Gtin>
+    <NotificatieBE></NotificatieBE>
+    <RetailPrijs>47.9500</RetailPrijs>
+    <Diepte>0</Diepte>
+    <Breedte>0</Breedte>
+    <Hoogte>0</Hoogte>
+    <Gewicht>0.00</Gewicht>
+    <Omdoos>0</Omdoos>
+    <Overdoos>0</Overdoos>
+    <Pallet>0</Pallet>
+    <Samenstelling>Magtein® magnesium L-threonaat 2000 mg, levert: , Magnesium (L-threonaat)  144 (38%RI)</Samenstelling>
+    <Samenstellingspecificatie>
+      <Samenstellingpositie>
+        <Naam>Magtein® magnesium L-threonaat</Naam>
+        <Hoeveelheid>2000 mg</Hoeveelheid>
+        <Info1></Info1>
+        <Info2></Info2>
+        <AdhRdh></AdhRdh>
+        <Toonvolgorde>1</Toonvolgorde>
+        <Indent>0</Indent>
+        <IsAllergeen>false</IsAllergeen>
+        <IsComment>false</IsComment>
+      </Samenstellingpositie>
+      <Samenstellingpositie>
+        <Naam>levert:</Naam>
+        <Hoeveelheid></Hoeveelheid>
+        <Info1></Info1>
+        <Info2></Info2>
+        <AdhRdh></AdhRdh>
+        <Toonvolgorde>2</Toonvolgorde>
+        <Indent>1</Indent>
+        <IsAllergeen>false</IsAllergeen>
+        <IsComment>false</IsComment>
+      </Samenstellingpositie>
+      <Samenstellingpositie>
+        <Naam>Magnesium (L-threonaat)</Naam>
+        <Hoeveelheid></Hoeveelheid>
+        <Info1></Info1>
+        <Info2>144</Info2>
+        <AdhRdh>38</AdhRdh>
+        <Toonvolgorde>3</Toonvolgorde>
+        <Indent>1</Indent>
+        <IsAllergeen>false</IsAllergeen>
+        <IsComment>false</IsComment>
+      </Samenstellingpositie>
+    </Samenstellingspecificatie>
+    <IngedientenDeclaratie>Mineraal, Capsulewand (Hydroxypropylmethylcellulose).</IngedientenDeclaratie>
+    <Ingredientenspecificatie>
+      <Ingredientenpositie>
+        <Naam>Mineraal</Naam>
+        <Hoeveelheid></Hoeveelheid>
+        <Info1></Info1>
+        <Info2></Info2>
+        <AdhRdh></AdhRdh>
+        <Toonvolgorde>1</Toonvolgorde>
+        <Indent>0</Indent>
+        <IsAllergeen>false</IsAllergeen>
+        <IsComment>false</IsComment>
+      </Ingredientenpositie>
+      <Ingredientenpositie>
+        <Naam>Capsulewand</Naam>
+        <Hoeveelheid></Hoeveelheid>
+        <Info1></Info1>
+        <Info2></Info2>
+        <AdhRdh></AdhRdh>
+        <Toonvolgorde>2</Toonvolgorde>
+        <Indent>0</Indent>
+        <IsAllergeen>false</IsAllergeen>
+        <IsComment>false</IsComment>
+      </Ingredientenpositie>
+      <Ingredientenpositie>
+        <Naam>Hydroxypropylmethylcellulose</Naam>
+        <Hoeveelheid></Hoeveelheid>
+        <Info1></Info1>
+        <Info2></Info2>
+        <AdhRdh></AdhRdh>
+        <Toonvolgorde>3</Toonvolgorde>
+        <Indent>1</Indent>
+        <IsAllergeen>false</IsAllergeen>
+        <IsComment>false</IsComment>
+      </Ingredientenpositie>
+    </Ingredientenspecificatie>
+    <AllergenenBevat></AllergenenBevat>
+    <AllergenenBevatMogelijk></AllergenenBevatMogelijk>
+    <AllergenenVrijVan>Gelatine, Gist, Toegevoegde suikers, Synthetische kleurstoffen, Synthetische geurstoffen en  Synthetische smaakstoffen</AllergenenVrijVan>
+    <OnderscheidendVermogen>Unieke verbinding van L-threonine en magnesium   Magnesium is goed voor het concentratievermogen en de gemoedstoestand   Draagt bij aan het functioneren van het geheugen</OnderscheidendVermogen>
+    <Zoektags />
+    <AfbeeldingUrl>https://images.vitortho.nl/rel/astercart/1440/6522.jpg</AfbeeldingUrl>
+    <LabelUrlSmall>https://images.vitortho.nl/rel/labels/320/LBL6522.jpg</LabelUrlSmall>
+    <LabelUrlMedium>https://images.vitortho.nl/rel/labels/1440/LBL6522.jpg</LabelUrlMedium>
+    <LabelUrlLarge>https://images.vitortho.nl/rel/labels/2560/LBL6522.jpg</LabelUrlLarge>
     <Combinatieproduct>false</Combinatieproduct>
     <CombiNr1>0</CombiNr1>
     <Combinr2>0</Combinr2>
