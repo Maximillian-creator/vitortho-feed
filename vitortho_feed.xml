@@ -41350,7 +41350,7 @@
         <IsComment>false</IsComment>
       </Samenstellingpositie>
     </Samenstellingspecificatie>
-    <IngedientenDeclaratie>Groenlipmossel (Weekdieren), Capsulewand (Hydroxypropylmethylcellulose), Gefermenteerde leucine, Mineraal, Antiklontermiddel (Siliciumdioxide).</IngedientenDeclaratie>
+    <IngedientenDeclaratie>Groenlipmossel (Weekdieren), Capsulewand (Hydroxypropylmethylcellulose), Gefermenteerde leucine, Mineraal, Bamboe extract.</IngedientenDeclaratie>
     <Ingredientenspecificatie>
       <Ingredientenpositie>
         <Naam>Groenlipmossel</Naam>
@@ -41419,24 +41419,13 @@
         <IsComment>false</IsComment>
       </Ingredientenpositie>
       <Ingredientenpositie>
-        <Naam>Antiklontermiddel</Naam>
+        <Naam>Bamboe extract</Naam>
         <Hoeveelheid></Hoeveelheid>
         <Info1></Info1>
         <Info2></Info2>
         <AdhRdh></AdhRdh>
         <Toonvolgorde>7</Toonvolgorde>
         <Indent>0</Indent>
-        <IsAllergeen>false</IsAllergeen>
-        <IsComment>false</IsComment>
-      </Ingredientenpositie>
-      <Ingredientenpositie>
-        <Naam>Siliciumdioxide</Naam>
-        <Hoeveelheid></Hoeveelheid>
-        <Info1></Info1>
-        <Info2></Info2>
-        <AdhRdh></AdhRdh>
-        <Toonvolgorde>8</Toonvolgorde>
-        <Indent>1</Indent>
         <IsAllergeen>false</IsAllergeen>
         <IsComment>false</IsComment>
       </Ingredientenpositie>
@@ -61719,7 +61708,7 @@
         <IsComment>false</IsComment>
       </Samenstellingpositie>
     </Samenstellingspecificatie>
-    <IngedientenDeclaratie>Groenlipmossel (Weekdieren), Capsulewand (Hydroxypropylmethylcellulose), Gefermenteerde leucine, Antiklontermiddel (Siliciumdioxide), Mineraal.</IngedientenDeclaratie>
+    <IngedientenDeclaratie>Groenlipmossel (Weekdieren), Capsulewand (Hydroxypropylmethylcellulose), Gefermenteerde leucine, Mineraal, Bamboe extract.</IngedientenDeclaratie>
     <Ingredientenspecificatie>
       <Ingredientenpositie>
         <Naam>Groenlipmossel</Naam>
@@ -61777,7 +61766,7 @@
         <IsComment>false</IsComment>
       </Ingredientenpositie>
       <Ingredientenpositie>
-        <Naam>Antiklontermiddel</Naam>
+        <Naam>Mineraal</Naam>
         <Hoeveelheid></Hoeveelheid>
         <Info1></Info1>
         <Info2></Info2>
@@ -61788,23 +61777,12 @@
         <IsComment>false</IsComment>
       </Ingredientenpositie>
       <Ingredientenpositie>
-        <Naam>Siliciumdioxide</Naam>
+        <Naam>Bamboe extract</Naam>
         <Hoeveelheid></Hoeveelheid>
         <Info1></Info1>
         <Info2></Info2>
         <AdhRdh></AdhRdh>
         <Toonvolgorde>7</Toonvolgorde>
-        <Indent>1</Indent>
-        <IsAllergeen>false</IsAllergeen>
-        <IsComment>false</IsComment>
-      </Ingredientenpositie>
-      <Ingredientenpositie>
-        <Naam>Mineraal</Naam>
-        <Hoeveelheid></Hoeveelheid>
-        <Info1></Info1>
-        <Info2></Info2>
-        <AdhRdh></AdhRdh>
-        <Toonvolgorde>8</Toonvolgorde>
         <Indent>0</Indent>
         <IsAllergeen>false</IsAllergeen>
         <IsComment>false</IsComment>
