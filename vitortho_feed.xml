@@ -18,6 +18,8 @@
     <Gtin>8717056143248</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>19.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -120,6 +122,8 @@
     <Gtin>8717056143255</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>19.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -244,6 +248,8 @@
     <Gtin>733739105530</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>27.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>69</Diepte>
     <Breedte>69</Breedte>
     <Hoogte>120</Hoogte>
@@ -731,6 +737,8 @@
     <Gtin>733739102072</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>21.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -855,6 +863,8 @@
     <Gtin>733739102089</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>24.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -1001,6 +1011,8 @@
     <Gtin>337391111900</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>33.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>45</Diepte>
     <Breedte>45</Breedte>
     <Hoogte>86</Hoogte>
@@ -1180,6 +1192,8 @@
     <Gtin>733739147356</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>18.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>45</Diepte>
     <Breedte>45</Breedte>
     <Hoogte>85</Hoogte>
@@ -1315,6 +1329,8 @@
     <Gtin>8717056141855</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>19.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -1472,6 +1488,8 @@
     <Gtin>8717056140315</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>22.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>59</Diepte>
     <Breedte>59</Breedte>
     <Hoogte>111</Hoogte>
@@ -1984,12 +2002,7 @@
     <AllergenenBevatMogelijk></AllergenenBevatMogelijk>
     <AllergenenVrijVan>Gelatine, Gist, Toegevoegde suikers, Synthetische kleurstoffen, Synthetische geurstoffen en  Synthetische smaakstoffen</AllergenenVrijVan>
     <OnderscheidendVermogen>Complete aanvulling op de dagelijkse voeding  Biologisch actieve vormen van vitamine B2, B6, foliumzuur en B12  Organische mineraalverbindingen  Vitamine K2 als menachinon-7 (VitaMK7®)  Natuurlijke vitamine E   Bevat onder meer vitamine C, D3 en zink ter ondersteuning van het immuunsysteem   Vitamine B12 activeert de natuurlijke energie in het lichaam  Vrij van kruiden</OnderscheidendVermogen>
-    <Zoektags>
-      <Zoektag>multi</Zoektag>
-      <Zoektag>multivitaminen</Zoektag>
-      <Zoektag>multivitamines</Zoektag>
-      <Zoektag>mineralen</Zoektag>
-    </Zoektags>
+    <Zoektags />
     <AfbeeldingUrl>https://images.vitortho.nl/rel/astercart/1440/7217.jpg</AfbeeldingUrl>
     <LabelUrlSmall>https://images.vitortho.nl/rel/labels/320/LBL7217.jpg</LabelUrlSmall>
     <LabelUrlMedium>https://images.vitortho.nl/rel/labels/1440/LBL7217.jpg</LabelUrlMedium>
@@ -2019,6 +2032,8 @@
     <Gtin>8717056141442</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>15.5000</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -2176,6 +2191,8 @@
     <Gtin>8717056141985</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>39.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>56</Diepte>
     <Breedte>56</Breedte>
     <Hoogte>109</Hoogte>
@@ -2388,6 +2405,8 @@
     <Gtin>8717056141992</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>32.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -2512,6 +2531,8 @@
     <Gtin>8717056141381</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>41.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>60</Diepte>
     <Breedte>60</Breedte>
     <Hoogte>110</Hoogte>
@@ -3153,6 +3174,8 @@
     <Gtin>8717056141398</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>19.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>49</Diepte>
     <Breedte>49</Breedte>
     <Hoogte>105</Hoogte>
@@ -3409,6 +3432,8 @@
     <Gtin>733739101112</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>25.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -3533,6 +3558,8 @@
     <Gtin>8717056141039</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>11.5000</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>28</Diepte>
     <Breedte>28</Breedte>
     <Hoogte>100</Hoogte>
@@ -3624,6 +3651,8 @@
     <Gtin>8717056140278</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>16.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>47</Diepte>
     <Breedte>47</Breedte>
     <Hoogte>87</Hoogte>
@@ -3748,6 +3777,8 @@
     <Gtin>8717056140261</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>8.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>47</Diepte>
     <Breedte>47</Breedte>
     <Hoogte>86</Hoogte>
@@ -3872,6 +3903,8 @@
     <Gtin>8717056143019</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>24.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>56</Diepte>
     <Breedte>56</Breedte>
     <Hoogte>109</Hoogte>
@@ -4040,6 +4073,8 @@
     <Gtin>8717056140827</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>19.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>46</Diepte>
     <Breedte>46</Breedte>
     <Hoogte>108</Hoogte>
@@ -4318,6 +4353,8 @@
     <Gtin>8717056141916</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>26.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>48</Diepte>
     <Breedte>48</Breedte>
     <Hoogte>101</Hoogte>
@@ -4530,6 +4567,8 @@
     <Gtin>8717056140353</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>21.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>59</Diepte>
     <Breedte>59</Breedte>
     <Hoogte>109</Hoogte>
@@ -5094,6 +5133,8 @@
     <Gtin>8717056141411</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>18.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>49</Diepte>
     <Breedte>49</Breedte>
     <Hoogte>95</Hoogte>
@@ -5240,6 +5281,8 @@
     <Gtin>8717056141596</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>23.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>47</Diepte>
     <Breedte>47</Breedte>
     <Hoogte>87</Hoogte>
@@ -5353,6 +5396,8 @@
     <Gtin>8717056141695</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>34.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>104</Hoogte>
@@ -5499,6 +5544,8 @@
     <Gtin>733739110855</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>22.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>62</Diepte>
     <Breedte>62</Breedte>
     <Hoogte>95</Hoogte>
@@ -5667,6 +5714,8 @@
     <Gtin>8717056141572</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>29.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>59</Diepte>
     <Breedte>59</Breedte>
     <Hoogte>111</Hoogte>
@@ -5835,6 +5884,8 @@
     <Gtin>733739109675</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>24.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>73</Diepte>
     <Breedte>73</Breedte>
     <Hoogte>130</Hoogte>
@@ -5904,6 +5955,8 @@
     <Gtin>733739102119</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>36.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>47</Diepte>
     <Breedte>47</Breedte>
     <Hoogte>87</Hoogte>
@@ -6039,6 +6092,8 @@
     <Gtin>8717056141282</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>18.5000</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>47</Diepte>
     <Breedte>47</Breedte>
     <Hoogte>87</Hoogte>
@@ -6295,6 +6350,8 @@
     <Gtin>8717056140896</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>11.5000</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>28</Diepte>
     <Breedte>28</Breedte>
     <Hoogte>100</Hoogte>
@@ -6386,6 +6443,8 @@
     <Gtin>733739101129</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>13.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>64</Diepte>
     <Breedte>64</Breedte>
     <Hoogte>112</Hoogte>
@@ -6532,6 +6591,8 @@
     <Gtin>8717056143040</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>19.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>49</Diepte>
     <Breedte>49</Breedte>
     <Hoogte>95</Hoogte>
@@ -6755,6 +6816,8 @@
     <Gtin>733739101594</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>39.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>60</Diepte>
     <Breedte>60</Breedte>
     <Hoogte>114</Hoogte>
@@ -7440,6 +7503,8 @@
     <Gtin>8717056141978</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>26.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -7718,6 +7783,8 @@
     <Gtin>8717056141725</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>34.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>104</Hoogte>
@@ -7864,6 +7931,8 @@
     <Gtin>8717056141565</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>15.5000</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>45</Diepte>
     <Breedte>45</Breedte>
     <Hoogte>85</Hoogte>
@@ -7966,6 +8035,8 @@
     <Gtin>8717056143026</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>24.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>61</Diepte>
     <Breedte>61</Breedte>
     <Hoogte>108</Hoogte>
@@ -8453,6 +8524,8 @@
     <Gtin>733739101495</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>37.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>64</Diepte>
     <Breedte>64</Breedte>
     <Hoogte>112</Hoogte>
@@ -8698,6 +8771,8 @@
     <Gtin>8717056141800</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>34.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>104</Hoogte>
@@ -8844,6 +8919,8 @@
     <Gtin>8717056141930</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>29.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>64</Diepte>
     <Breedte>64</Breedte>
     <Hoogte>111</Hoogte>
@@ -9155,6 +9232,8 @@
     <Gtin>733739102843</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>25.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>64</Diepte>
     <Breedte>64</Breedte>
     <Hoogte>112</Hoogte>
@@ -9279,6 +9358,8 @@
     <Gtin>8717056141893</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>19.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>46</Diepte>
     <Breedte>46</Breedte>
     <Hoogte>104</Hoogte>
@@ -9612,6 +9693,8 @@
     <Gtin>733739100672</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>18.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>64</Diepte>
     <Breedte>64</Breedte>
     <Hoogte>112</Hoogte>
@@ -9780,6 +9863,8 @@
     <Gtin>8717056141657</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>16.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>49</Diepte>
     <Breedte>49</Breedte>
     <Hoogte>95</Hoogte>
@@ -9926,6 +10011,8 @@
     <Gtin>8717056141664</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>36.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>68</Diepte>
     <Breedte>68</Breedte>
     <Hoogte>120</Hoogte>
@@ -10182,6 +10269,8 @@
     <Gtin>733739102324</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>22.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>64</Diepte>
     <Breedte>64</Breedte>
     <Hoogte>133</Hoogte>
@@ -10361,6 +10450,8 @@
     <Gtin>733739146168</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>43.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -10518,6 +10609,8 @@
     <Gtin>8717056141244</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>24.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>48</Diepte>
     <Breedte>48</Breedte>
     <Hoogte>103</Hoogte>
@@ -10708,6 +10801,8 @@
     <Gtin>8717056141268</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>19.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>54</Diepte>
     <Breedte>56</Breedte>
     <Hoogte>127</Hoogte>
@@ -10964,6 +11059,8 @@
     <Gtin>8717056140872</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>29.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>59</Diepte>
     <Breedte>59</Breedte>
     <Hoogte>109</Hoogte>
@@ -11594,6 +11691,8 @@
     <Gtin>733739114037</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>39.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>64</Diepte>
     <Breedte>64</Breedte>
     <Hoogte>112</Hoogte>
@@ -12191,6 +12290,8 @@
     <Gtin>8717056140209</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>27.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>49</Diepte>
     <Breedte>49</Breedte>
     <Hoogte>95</Hoogte>
@@ -12436,6 +12537,8 @@
     <Gtin>733739101396</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>39.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>74</Diepte>
     <Breedte>74</Breedte>
     <Hoogte>112</Hoogte>
@@ -12615,6 +12718,8 @@
     <Gtin>733739101365</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>21.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>65</Diepte>
     <Breedte>65</Breedte>
     <Hoogte>112</Hoogte>
@@ -12772,6 +12877,8 @@
     <Gtin>8717056141947</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>23.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -12973,6 +13080,8 @@
     <Gtin>733736111626</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>28.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -13119,6 +13228,8 @@
     <Gtin>733739101662</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>16.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -13232,6 +13343,8 @@
     <Gtin>733739146021</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>24.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>73</Diepte>
     <Breedte>73</Breedte>
     <Hoogte>130</Hoogte>
@@ -13334,6 +13447,8 @@
     <Gtin>733739149657</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>29.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>60</Diepte>
     <Breedte>60</Breedte>
     <Hoogte>115</Hoogte>
@@ -13491,6 +13606,8 @@
     <Gtin>8717056141084</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>29.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>48</Diepte>
     <Breedte>48</Breedte>
     <Hoogte>103</Hoogte>
@@ -13758,6 +13875,8 @@
     <Gtin>733739146335</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>27.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -13882,6 +14001,8 @@
     <Gtin>733739113368</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>37.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>47</Diepte>
     <Breedte>47</Breedte>
     <Hoogte>87</Hoogte>
@@ -14061,6 +14182,8 @@
     <Gtin>8717056141831</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>34.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>104</Hoogte>
@@ -14207,6 +14330,8 @@
     <Gtin>733739147325</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>39.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>70</Diepte>
     <Breedte>70</Breedte>
     <Hoogte>127</Hoogte>
@@ -14375,6 +14500,8 @@
     <Gtin>8717056140063</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>19.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>49</Diepte>
     <Breedte>49</Breedte>
     <Hoogte>93</Hoogte>
@@ -14587,6 +14714,8 @@
     <Gtin>733739112897</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>22.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>58</Diepte>
     <Breedte>58</Breedte>
     <Hoogte>109</Hoogte>
@@ -14733,6 +14862,8 @@
     <Gtin>733739112880</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>28.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -14890,6 +15021,8 @@
     <Gtin>8717056141497</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>39.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -15047,6 +15180,8 @@
     <Gtin>8717056141718</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>34.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>104</Hoogte>
@@ -15193,6 +15328,8 @@
     <Gtin>8717056140469</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>25.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>59</Diepte>
     <Breedte>59</Breedte>
     <Hoogte>112</Hoogte>
@@ -15383,6 +15520,8 @@
     <Gtin>733739145994</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>21.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>64</Diepte>
     <Breedte>64</Breedte>
     <Hoogte>112</Hoogte>
@@ -15584,6 +15723,8 @@
     <Gtin>733739112996</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>9.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>46</Diepte>
     <Breedte>46</Breedte>
     <Hoogte>87</Hoogte>
@@ -15719,6 +15860,8 @@
     <Gtin>733739109682</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>34.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>63</Diepte>
     <Breedte>63</Breedte>
     <Hoogte>111</Hoogte>
@@ -16162,6 +16305,8 @@
     <Gtin>733739147721</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>27.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>49</Diepte>
     <Breedte>49</Breedte>
     <Hoogte>102</Hoogte>
@@ -16363,6 +16508,8 @@
     <Gtin>733739102218</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>28.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>64</Diepte>
     <Breedte>64</Breedte>
     <Hoogte>113</Hoogte>
@@ -16608,6 +16755,8 @@
     <Gtin>8717056141473</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>16.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>69</Diepte>
     <Breedte>69</Breedte>
     <Hoogte>119</Hoogte>
@@ -16787,6 +16936,8 @@
     <Gtin>8717056143033</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>42.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -17274,6 +17425,8 @@
     <Gtin>8717056141602</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>47.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>59</Diepte>
     <Breedte>59</Breedte>
     <Hoogte>111</Hoogte>
@@ -17431,6 +17584,8 @@
     <Gtin>733736111633</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>27.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -17555,6 +17710,8 @@
     <Gtin>733739114426</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>18.5000</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>59</Diepte>
     <Breedte>59</Breedte>
     <Hoogte>109</Hoogte>
@@ -17668,6 +17825,8 @@
     <Gtin>733739114419</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>29.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -17803,6 +17962,8 @@
     <Gtin>8717056141619</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>27.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -18037,6 +18198,8 @@
     <Gtin></Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>1.0000</RetailPrijs>
+    <BtwClass>H</BtwClass>
+    <BtwPct>0.2100</BtwPct>
     <Diepte>125</Diepte>
     <Breedte>750</Breedte>
     <Hoogte>250</Hoogte>
@@ -18082,6 +18245,8 @@
     <Gtin>8717056141367</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>19.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>56</Diepte>
     <Breedte>56</Breedte>
     <Hoogte>107</Hoogte>
@@ -18327,6 +18492,8 @@
     <Gtin>8717056140988</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>22.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>104</Hoogte>
@@ -18462,6 +18629,8 @@
     <Gtin>8717056141008</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>25.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>59</Diepte>
     <Breedte>59</Breedte>
     <Hoogte>102</Hoogte>
@@ -18707,6 +18876,8 @@
     <Gtin>733739145598</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>22.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>73</Diepte>
     <Breedte>73</Breedte>
     <Hoogte>131</Hoogte>
@@ -18776,6 +18947,8 @@
     <Gtin>733739145550</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>16.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>32</Diepte>
     <Breedte>32</Breedte>
     <Hoogte>88</Hoogte>
@@ -18856,6 +19029,8 @@
     <Gtin>733739145567</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>22.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -18991,6 +19166,8 @@
     <Gtin>8717056140230</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>29.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>93</Hoogte>
@@ -19247,6 +19424,8 @@
     <Gtin>8717056140247</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>22.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>47</Diepte>
     <Breedte>47</Breedte>
     <Hoogte>87</Hoogte>
@@ -19558,6 +19737,8 @@
     <Gtin>8717056140599</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>25.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>45</Diepte>
     <Breedte>45</Breedte>
     <Hoogte>85</Hoogte>
@@ -19737,6 +19918,8 @@
     <Gtin>8717056140339</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>24.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>104</Diepte>
     <Breedte>104</Breedte>
     <Hoogte>88</Hoogte>
@@ -20213,6 +20396,8 @@
     <Gtin>8717056140377</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>29.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>59</Diepte>
     <Breedte>59</Breedte>
     <Hoogte>109</Hoogte>
@@ -20876,6 +21061,8 @@
     <Gtin>8717056141480</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>16.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -21033,6 +21220,8 @@
     <Gtin>8717056143057</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>36.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>68</Diepte>
     <Breedte>68</Breedte>
     <Hoogte>120</Hoogte>
@@ -21256,6 +21445,8 @@
     <Gtin>733739146250</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>24.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>70</Diepte>
     <Breedte>70</Breedte>
     <Hoogte>120</Hoogte>
@@ -21413,6 +21604,8 @@
     <Gtin>733739147073</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>47.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>91</Diepte>
     <Breedte>91</Breedte>
     <Hoogte>210</Hoogte>
@@ -21482,6 +21675,8 @@
     <Gtin>733739146267</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>37.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>81</Diepte>
     <Breedte>81</Breedte>
     <Hoogte>160</Hoogte>
@@ -21639,6 +21834,8 @@
     <Gtin>733739148193</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>24.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>69</Diepte>
     <Breedte>69</Breedte>
     <Hoogte>120</Hoogte>
@@ -21785,6 +21982,8 @@
     <Gtin>8717056140889</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>55.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>64</Diepte>
     <Breedte>64</Breedte>
     <Hoogte>111</Hoogte>
@@ -22415,6 +22614,8 @@
     <Gtin>8717056141589</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>22.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>47</Diepte>
     <Breedte>47</Breedte>
     <Hoogte>86</Hoogte>
@@ -22561,6 +22762,8 @@
     <Gtin>733739110862</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>39.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>70</Diepte>
     <Breedte>70</Breedte>
     <Hoogte>125</Hoogte>
@@ -22729,6 +22932,8 @@
     <Gtin>8717056140391</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>29.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>59</Diepte>
     <Breedte>59</Breedte>
     <Hoogte>110</Hoogte>
@@ -23307,9 +23512,7 @@
     <AllergenenBevatMogelijk></AllergenenBevatMogelijk>
     <AllergenenVrijVan>Tarwe, Gluten, Soja, Melk, Ei, Vis, Schaaldieren, Noten, Gelatine, Gist, Toegevoegde suikers, Synthetische kleurstoffen, Synthetische geurstoffen en  Synthetische smaakstoffen</AllergenenVrijVan>
     <OnderscheidendVermogen>Nu ook geschikt voor veganisten  Biologisch actieve vormen van vitamine B2, B6, foliumzuur en B12  Organische mineraalverbindingen  Vitamine K2 als menachinon-7 (VitaMK7®)  Bevat 25 mcg (1000 IE) vitamine D3, o.a. voor het behoud van sterke botten  Vitamine D zorgt mede voor een goede weerstand  Vitamine B12 ondersteunt het energieniveau  Vitamine B12 houdt de geest helder en is goed voor het geheugen  Bevat enzymen (o.a. papaïne en bromelaïne), astaxanthine en luteïne</OnderscheidendVermogen>
-    <Zoektags>
-      <Zoektag>multi</Zoektag>
-    </Zoektags>
+    <Zoektags />
     <AfbeeldingUrl>https://images.vitortho.nl/rel/astercart/1440/7226.jpg</AfbeeldingUrl>
     <LabelUrlSmall>https://images.vitortho.nl/rel/labels/320/LBL7226.jpg</LabelUrlSmall>
     <LabelUrlMedium>https://images.vitortho.nl/rel/labels/1440/LBL7226.jpg</LabelUrlMedium>
@@ -23339,6 +23542,8 @@
     <Gtin>8717056141374</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>18.5000</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>45</Diepte>
     <Breedte>45</Breedte>
     <Hoogte>85</Hoogte>
@@ -23474,6 +23679,8 @@
     <Gtin>733739111074</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>29.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>53</Diepte>
     <Breedte>53</Breedte>
     <Hoogte>96</Hoogte>
@@ -23708,6 +23915,8 @@
     <Gtin>733739146342</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>24.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -23832,6 +24041,8 @@
     <Gtin>733739105905</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>24.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>59</Diepte>
     <Breedte>59</Breedte>
     <Hoogte>115</Hoogte>
@@ -24066,6 +24277,8 @@
     <Gtin>733739102409</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>39.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>49</Diepte>
     <Breedte>49</Breedte>
     <Hoogte>118</Hoogte>
@@ -24190,6 +24403,8 @@
     <Gtin>733739110374</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>15.5000</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>39</Diepte>
     <Breedte>39</Breedte>
     <Hoogte>116</Hoogte>
@@ -24270,6 +24485,8 @@
     <Gtin>8717056140797</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>21.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>46</Diepte>
     <Breedte>46</Breedte>
     <Hoogte>108</Hoogte>
@@ -24460,6 +24677,8 @@
     <Gtin>8717056140483</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>15.5000</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>48</Diepte>
     <Breedte>48</Breedte>
     <Hoogte>101</Hoogte>
@@ -24584,6 +24803,8 @@
     <Gtin>8717056141329</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>19.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -24730,6 +24951,8 @@
     <Gtin>733739102638</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>16.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>48</Diepte>
     <Breedte>48</Breedte>
     <Hoogte>87</Hoogte>
@@ -24854,6 +25077,8 @@
     <Gtin>733739102645</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>16.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>49</Diepte>
     <Breedte>49</Breedte>
     <Hoogte>107</Hoogte>
@@ -24989,6 +25214,8 @@
     <Gtin>733739102737</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>18.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -25102,6 +25329,8 @@
     <Gtin>733739102706</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>18.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>47</Diepte>
     <Breedte>47</Breedte>
     <Hoogte>88</Hoogte>
@@ -25248,6 +25477,8 @@
     <Gtin>733739102690</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>18.5000</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -25383,6 +25614,8 @@
     <Gtin>8717056140254</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>19.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>47</Diepte>
     <Breedte>47</Breedte>
     <Hoogte>87</Hoogte>
@@ -25507,6 +25740,8 @@
     <Gtin>733739102195</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>18.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>58</Diepte>
     <Breedte>58</Breedte>
     <Hoogte>111</Hoogte>
@@ -25642,6 +25877,8 @@
     <Gtin>733739102188</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>18.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -25777,6 +26014,8 @@
     <Gtin>733739102164</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>22.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>64</Diepte>
     <Breedte>64</Breedte>
     <Hoogte>111</Hoogte>
@@ -25923,6 +26162,8 @@
     <Gtin>8717056141671</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>16.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>49</Diepte>
     <Breedte>49</Breedte>
     <Hoogte>95</Hoogte>
@@ -26124,6 +26365,8 @@
     <Gtin>733739112712</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>21.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>47</Diepte>
     <Breedte>47</Breedte>
     <Hoogte>87</Hoogte>
@@ -26369,6 +26612,8 @@
     <Gtin>733739100382</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>44.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>73</Diepte>
     <Breedte>73</Breedte>
     <Hoogte>131</Hoogte>
@@ -26592,6 +26837,8 @@
     <Gtin>8717056140292</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>27.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>47</Diepte>
     <Breedte>47</Breedte>
     <Hoogte>87</Hoogte>
@@ -26760,6 +27007,8 @@
     <Gtin>733739145987</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>33.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>73</Diepte>
     <Breedte>73</Breedte>
     <Hoogte>130</Hoogte>
@@ -27016,6 +27265,8 @@
     <Gtin>733739102966</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>36.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>64</Diepte>
     <Breedte>64</Breedte>
     <Hoogte>112</Hoogte>
@@ -27195,6 +27446,8 @@
     <Gtin>733739102683</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>18.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>48</Diepte>
     <Breedte>48</Breedte>
     <Hoogte>87</Hoogte>
@@ -27385,6 +27638,8 @@
     <Gtin>733739113542</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>22.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>98</Breedte>
     <Hoogte>146</Hoogte>
@@ -27696,6 +27951,8 @@
     <Gtin>733739102201</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>24.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>48</Diepte>
     <Breedte>48</Breedte>
     <Hoogte>88</Hoogte>
@@ -27886,6 +28143,8 @@
     <Gtin>733739145604</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>44.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>67</Diepte>
     <Breedte>67</Breedte>
     <Hoogte>120</Hoogte>
@@ -27955,6 +28214,8 @@
     <Gtin>733739146045</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>36.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>64</Diepte>
     <Breedte>64</Breedte>
     <Hoogte>112</Hoogte>
@@ -28134,6 +28395,8 @@
     <Gtin>733739102171</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>22.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>116</Hoogte>
@@ -28258,6 +28521,8 @@
     <Gtin>733739146007</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>18.5000</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -28393,6 +28658,8 @@
     <Gtin>8717056140223</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>11.5000</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>49</Diepte>
     <Breedte>49</Breedte>
     <Hoogte>95</Hoogte>
@@ -28528,6 +28795,8 @@
     <Gtin>8717056140285</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>37.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>47</Diepte>
     <Breedte>47</Breedte>
     <Hoogte>87</Hoogte>
@@ -28652,6 +28921,8 @@
     <Gtin>8717056140308</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>44.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>62</Diepte>
     <Breedte>62</Breedte>
     <Hoogte>117</Hoogte>
@@ -28798,6 +29069,8 @@
     <Gtin>733739102577</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>22.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>70</Diepte>
     <Breedte>70</Breedte>
     <Hoogte>120</Hoogte>
@@ -28867,6 +29140,8 @@
     <Gtin>733739102560</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>36.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>69</Diepte>
     <Breedte>69</Breedte>
     <Hoogte>119</Hoogte>
@@ -28947,6 +29222,8 @@
     <Gtin>733739102287</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>27.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>64</Diepte>
     <Breedte>64</Breedte>
     <Hoogte>112</Hoogte>
@@ -29082,6 +29359,8 @@
     <Gtin>733739100696</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>21.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -29217,6 +29496,8 @@
     <Gtin>733739102317</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>25.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>64</Diepte>
     <Breedte>64</Breedte>
     <Hoogte>112</Hoogte>
@@ -29352,6 +29633,8 @@
     <Gtin>733739101624</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>27.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -29487,6 +29770,8 @@
     <Gtin>733739147097</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>43.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>42</Diepte>
     <Breedte>42</Breedte>
     <Hoogte>81</Hoogte>
@@ -29776,6 +30061,8 @@
     <Gtin>733739147080</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>55.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>75</Diepte>
     <Breedte>75</Breedte>
     <Hoogte>134</Hoogte>
@@ -29922,6 +30209,8 @@
     <Gtin>8717056145556</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>19.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>59</Diepte>
     <Breedte>59</Breedte>
     <Hoogte>94</Hoogte>
@@ -30046,6 +30335,8 @@
     <Gtin>733739101815</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>18.5000</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -30159,6 +30450,8 @@
     <Gtin>8717056141923</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>23.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -30305,6 +30598,8 @@
     <Gtin>8717056141770</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>28.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -30473,6 +30768,8 @@
     <Gtin>733739108524</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>18.5000</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -30586,6 +30883,8 @@
     <Gtin>733739101792</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>22.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -30710,6 +31009,8 @@
     <Gtin>733739101808</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>16.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -30823,6 +31124,8 @@
     <Gtin>8717056141312</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>29.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -31134,6 +31437,8 @@
     <Gtin>8717056141909</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>29.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>64</Diepte>
     <Breedte>64</Breedte>
     <Hoogte>112</Hoogte>
@@ -31357,6 +31662,8 @@
     <Gtin>733739101013</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>29.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>64</Diepte>
     <Breedte>64</Breedte>
     <Hoogte>112</Hoogte>
@@ -31547,6 +31854,8 @@
     <Gtin>733739101822</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>18.5000</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>47</Diepte>
     <Breedte>47</Breedte>
     <Hoogte>89</Hoogte>
@@ -31693,6 +32002,8 @@
     <Gtin>8717056140773</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>55.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>61</Diepte>
     <Breedte>61</Breedte>
     <Hoogte>109</Hoogte>
@@ -32301,6 +32612,8 @@
     <Gtin>8717056141787</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>25.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>104</Hoogte>
@@ -32425,6 +32738,8 @@
     <Gtin>8717056143279</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>19.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -32648,6 +32963,8 @@
     <Gtin>8717056141534</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>19.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -32794,6 +33111,8 @@
     <Gtin>8717056140360</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>29.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>59</Diepte>
     <Breedte>59</Breedte>
     <Hoogte>110</Hoogte>
@@ -33413,6 +33732,8 @@
     <Gtin>733739109736</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>21.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>38</Diepte>
     <Breedte>38</Breedte>
     <Hoogte>118</Hoogte>
@@ -33658,6 +33979,8 @@
     <Gtin>733739113344</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>21.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>63</Diepte>
     <Breedte>63</Breedte>
     <Hoogte>112</Hoogte>
@@ -33815,6 +34138,8 @@
     <Gtin>8717056140070</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>25.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>64</Diepte>
     <Breedte>64</Breedte>
     <Hoogte>47</Hoogte>
@@ -34126,6 +34451,8 @@
     <Gtin>8717056140322</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>39.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>64</Diepte>
     <Breedte>64</Breedte>
     <Hoogte>111</Hoogte>
@@ -34668,6 +34995,8 @@
     <Gtin>733739108593</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>25.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>58</Diepte>
     <Breedte>58</Breedte>
     <Hoogte>110</Hoogte>
@@ -34792,6 +35121,8 @@
     <Gtin>733739102140</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>15.5000</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>49</Diepte>
     <Breedte>49</Breedte>
     <Hoogte>118</Hoogte>
@@ -34916,6 +35247,8 @@
     <Gtin>8717056140216</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>13.5000</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>104</Hoogte>
@@ -35139,6 +35472,8 @@
     <Gtin>8717056141169</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>13.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>56</Diepte>
     <Breedte>56</Breedte>
     <Hoogte>105</Hoogte>
@@ -35274,6 +35609,8 @@
     <Gtin>8717056141176</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>15.5000</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>56</Diepte>
     <Breedte>56</Breedte>
     <Hoogte>105</Hoogte>
@@ -35420,6 +35757,8 @@
     <Gtin>8717056140506</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>29.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -35786,6 +36125,8 @@
     <Gtin>8717056140513</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>49.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>63</Diepte>
     <Breedte>63</Breedte>
     <Hoogte>110</Hoogte>
@@ -36152,6 +36493,8 @@
     <Gtin>733739147349</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>24.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>48</Diepte>
     <Breedte>48</Breedte>
     <Hoogte>104</Hoogte>
@@ -36551,6 +36894,8 @@
     <Gtin>8717056141046</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>15.5000</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -36818,6 +37163,8 @@
     <Gtin>8717056140056</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>32.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>49</Diepte>
     <Breedte>49</Breedte>
     <Hoogte>95</Hoogte>
@@ -36920,6 +37267,8 @@
     <Gtin>733739101242</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>18.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>70</Diepte>
     <Breedte>70</Breedte>
     <Hoogte>120</Hoogte>
@@ -37099,6 +37448,8 @@
     <Gtin>8717056140858</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>55.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>61</Diepte>
     <Breedte>61</Breedte>
     <Hoogte>109</Hoogte>
@@ -37685,6 +38036,8 @@
     <Gtin></Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>72.9800</RetailPrijs>
+    <BtwClass>H</BtwClass>
+    <BtwPct>0.2100</BtwPct>
     <Diepte>340</Diepte>
     <Breedte>300</Breedte>
     <Hoogte>190</Hoogte>
@@ -37730,6 +38083,8 @@
     <Gtin>733739147479</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>36.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>75</Diepte>
     <Breedte>75</Breedte>
     <Hoogte>134</Hoogte>
@@ -37898,6 +38253,8 @@
     <Gtin>8717056141299</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>7.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>45</Diepte>
     <Breedte>45</Breedte>
     <Hoogte>85</Hoogte>
@@ -38154,6 +38511,8 @@
     <Gtin>8717056141305</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>11.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -38410,6 +38769,8 @@
     <Gtin>733739101884</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>21.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>115</Hoogte>
@@ -38633,6 +38994,8 @@
     <Gtin>733739101310</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>33.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>46</Diepte>
     <Breedte>46</Breedte>
     <Hoogte>87</Hoogte>
@@ -38823,6 +39186,8 @@
     <Gtin>733739107718</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>32.5000</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>57</Diepte>
     <Breedte>57</Breedte>
     <Hoogte>101</Hoogte>
@@ -39079,6 +39444,8 @@
     <Gtin>8717056141343</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>19.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -39203,6 +39570,8 @@
     <Gtin>733739101075</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>22.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>69</Diepte>
     <Breedte>69</Breedte>
     <Hoogte>119</Hoogte>
@@ -39316,6 +39685,8 @@
     <Gtin>8717056141428</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>34.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>59</Diepte>
     <Breedte>59</Breedte>
     <Hoogte>102</Hoogte>
@@ -39440,6 +39811,8 @@
     <Gtin>733739101334</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>29.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>106</Hoogte>
@@ -39806,6 +40179,8 @@
     <Gtin>733739101341</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>46.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>69</Diepte>
     <Breedte>69</Breedte>
     <Hoogte>120</Hoogte>
@@ -40172,6 +40547,8 @@
     <Gtin>733739147363</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>33.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>45</Diepte>
     <Breedte>45</Breedte>
     <Hoogte>85</Hoogte>
@@ -40307,6 +40684,8 @@
     <Gtin>733739102379</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>29.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>63</Diepte>
     <Breedte>63</Breedte>
     <Hoogte>111</Hoogte>
@@ -40544,10 +40923,7 @@
     <AllergenenBevatMogelijk></AllergenenBevatMogelijk>
     <AllergenenVrijVan></AllergenenVrijVan>
     <OnderscheidendVermogen></OnderscheidendVermogen>
-    <Zoektags>
-      <Zoektag>enzym</Zoektag>
-      <Zoektag>enzymen</Zoektag>
-    </Zoektags>
+    <Zoektags />
     <AfbeeldingUrl>https://images.vitortho.nl/rel/astercart/1440/8413.jpg</AfbeeldingUrl>
     <LabelUrlSmall>https://images.vitortho.nl/rel/labels/320/LBL8413.jpg</LabelUrlSmall>
     <LabelUrlMedium>https://images.vitortho.nl/rel/labels/1440/LBL8413.jpg</LabelUrlMedium>
@@ -40577,6 +40953,8 @@
     <Gtin>8717056140476</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>16.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>49</Diepte>
     <Breedte>49</Breedte>
     <Hoogte>105</Hoogte>
@@ -40723,6 +41101,8 @@
     <Gtin>733739102362</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>27.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>64</Diepte>
     <Breedte>64</Breedte>
     <Hoogte>112</Hoogte>
@@ -40891,6 +41271,8 @@
     <Gtin>733739101358</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>18.5000</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>64</Diepte>
     <Breedte>64</Breedte>
     <Hoogte>112</Hoogte>
@@ -41117,10 +41499,7 @@
     <AllergenenBevatMogelijk></AllergenenBevatMogelijk>
     <AllergenenVrijVan>Tarwe, Gluten, Soja, Melk, Ei, Vis, Schaaldieren en  Noten</AllergenenVrijVan>
     <OnderscheidendVermogen></OnderscheidendVermogen>
-    <Zoektags>
-      <Zoektag>enzym</Zoektag>
-      <Zoektag>enzymen</Zoektag>
-    </Zoektags>
+    <Zoektags />
     <AfbeeldingUrl>https://images.vitortho.nl/rel/astercart/1440/8420.jpg</AfbeeldingUrl>
     <LabelUrlSmall>https://images.vitortho.nl/rel/labels/320/LBL8420.jpg</LabelUrlSmall>
     <LabelUrlMedium>https://images.vitortho.nl/rel/labels/1440/LBL8420.jpg</LabelUrlMedium>
@@ -41150,6 +41529,8 @@
     <Gtin>733739100726</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>18.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>69</Diepte>
     <Breedte>69</Breedte>
     <Hoogte>120</Hoogte>
@@ -41318,6 +41699,8 @@
     <Gtin>8717056140759</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>24.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>45</Diepte>
     <Breedte>45</Breedte>
     <Hoogte>84</Hoogte>
@@ -41464,6 +41847,8 @@
     <Gtin>733739102386</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>39.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -41599,6 +41984,8 @@
     <Gtin>733739146014</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>33.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>47</Diepte>
     <Breedte>47</Breedte>
     <Hoogte>88</Hoogte>
@@ -41800,6 +42187,8 @@
     <Gtin>733739147462</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>18.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>45</Diepte>
     <Breedte>45</Breedte>
     <Hoogte>85</Hoogte>
@@ -41990,6 +42379,8 @@
     <Gtin>733739147332</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>33.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>70</Diepte>
     <Breedte>70</Breedte>
     <Hoogte>128</Hoogte>
@@ -42147,6 +42538,8 @@
     <Gtin>733739106742</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>39.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>62</Diepte>
     <Breedte>62</Breedte>
     <Hoogte>112</Hoogte>
@@ -42293,6 +42686,8 @@
     <Gtin>8717056140766</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>55.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>61</Diepte>
     <Breedte>61</Breedte>
     <Hoogte>109</Hoogte>
@@ -42923,6 +43318,8 @@
     <Gtin>8717056141275</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>25.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>48</Diepte>
     <Breedte>48</Breedte>
     <Hoogte>103</Hoogte>
@@ -43135,6 +43532,8 @@
     <Gtin>8717056140742</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>23.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>54</Diepte>
     <Breedte>56</Breedte>
     <Hoogte>127</Hoogte>
@@ -43281,6 +43680,8 @@
     <Gtin>8717056140919</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>12.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>48</Diepte>
     <Breedte>48</Breedte>
     <Hoogte>102</Hoogte>
@@ -43405,6 +43806,8 @@
     <Gtin>733739101853</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>18.5000</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>46</Diepte>
     <Breedte>46</Breedte>
     <Hoogte>106</Hoogte>
@@ -43562,6 +43965,8 @@
     <Gtin>733739101860</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>39.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>64</Diepte>
     <Breedte>64</Breedte>
     <Hoogte>112</Hoogte>
@@ -43785,6 +44190,8 @@
     <Gtin>8717056140704</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>24.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>54</Diepte>
     <Breedte>56</Breedte>
     <Hoogte>127</Hoogte>
@@ -43942,6 +44349,8 @@
     <Gtin>8717056140711</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>19.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>54</Diepte>
     <Breedte>56</Breedte>
     <Hoogte>127</Hoogte>
@@ -44154,6 +44563,8 @@
     <Gtin>8717056140728</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>29.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>54</Diepte>
     <Breedte>56</Breedte>
     <Hoogte>127</Hoogte>
@@ -44322,6 +44733,8 @@
     <Gtin>733739101600</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>39.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>49</Diepte>
     <Breedte>49</Breedte>
     <Hoogte>105</Hoogte>
@@ -44468,6 +44881,8 @@
     <Gtin>733739105455</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>28.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>106</Hoogte>
@@ -44790,6 +45205,8 @@
     <Gtin>733739113375</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>37.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -44991,6 +45408,8 @@
     <Gtin>733739101907</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>33.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>62</Diepte>
     <Breedte>62</Breedte>
     <Hoogte>115</Hoogte>
@@ -45115,6 +45534,8 @@
     <Gtin>8717056140346</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>21.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>59</Diepte>
     <Breedte>59</Breedte>
     <Hoogte>110</Hoogte>
@@ -45756,6 +46177,8 @@
     <Gtin>8717056140438</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>19.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -45891,6 +46314,8 @@
     <Gtin>733739100757</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>18.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>106</Hoogte>
@@ -45993,6 +46418,8 @@
     <Gtin>733739102003</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>25.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>46</Diepte>
     <Breedte>46</Breedte>
     <Hoogte>87</Hoogte>
@@ -46106,6 +46533,8 @@
     <Gtin>8717056140933</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>19.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>56</Diepte>
     <Breedte>56</Breedte>
     <Hoogte>107</Hoogte>
@@ -46318,6 +46747,8 @@
     <Gtin>8717056140964</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>19.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>55</Diepte>
     <Breedte>55</Breedte>
     <Hoogte>105</Hoogte>
@@ -46497,6 +46928,8 @@
     <Gtin>8717056141794</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>17.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -46775,6 +47208,8 @@
     <Gtin>733739102461</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>18.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>73</Diepte>
     <Breedte>73</Breedte>
     <Hoogte>130</Hoogte>
@@ -47053,6 +47488,8 @@
     <Gtin>733739114273</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>43.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>81</Diepte>
     <Breedte>81</Breedte>
     <Hoogte>155</Hoogte>
@@ -47221,6 +47658,8 @@
     <Gtin>733739102515</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>18.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>65</Diepte>
     <Breedte>65</Breedte>
     <Hoogte>113</Hoogte>
@@ -47400,6 +47839,8 @@
     <Gtin>733739100351</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>34.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>75</Diepte>
     <Breedte>75</Breedte>
     <Hoogte>135</Hoogte>
@@ -47579,6 +48020,8 @@
     <Gtin>733739100344</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>37.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>77</Diepte>
     <Breedte>77</Breedte>
     <Hoogte>137</Hoogte>
@@ -47736,6 +48179,8 @@
     <Gtin>733739100368</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>18.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>62</Diepte>
     <Breedte>62</Breedte>
     <Hoogte>115</Hoogte>
@@ -47926,6 +48371,8 @@
     <Gtin>733739100399</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>24.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>64</Diepte>
     <Breedte>64</Breedte>
     <Hoogte>113</Hoogte>
@@ -48248,6 +48695,8 @@
     <Gtin>733739113351</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>43.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>58</Diepte>
     <Breedte>58</Breedte>
     <Hoogte>110</Hoogte>
@@ -48416,6 +48865,8 @@
     <Gtin>733739146038</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>32.5000</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>77</Diepte>
     <Breedte>77</Breedte>
     <Hoogte>137</Hoogte>
@@ -48507,6 +48958,8 @@
     <Gtin>733739100375</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>37.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>81</Diepte>
     <Breedte>81</Breedte>
     <Hoogte>154</Hoogte>
@@ -48697,6 +49150,8 @@
     <Gtin>733739100764</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>27.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>64</Diepte>
     <Breedte>64</Breedte>
     <Hoogte>112</Hoogte>
@@ -48843,6 +49298,8 @@
     <Gtin>8717056141688</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>39.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>54</Diepte>
     <Breedte>56</Breedte>
     <Hoogte>127</Hoogte>
@@ -49077,6 +49534,8 @@
     <Gtin>733739100948</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>15.5000</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>106</Hoogte>
@@ -49179,6 +49638,8 @@
     <Gtin>733739100429</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>27.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -49314,6 +49775,8 @@
     <Gtin>733739100573</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>24.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>46</Diepte>
     <Breedte>46</Breedte>
     <Hoogte>88</Hoogte>
@@ -49449,6 +49912,8 @@
     <Gtin>733739100436</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>29.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -49584,6 +50049,8 @@
     <Gtin>733739102805</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>18.5000</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>28</Diepte>
     <Breedte>28</Breedte>
     <Hoogte>105</Hoogte>
@@ -49675,6 +50142,8 @@
     <Gtin>8717056140834</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>23.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>54</Diepte>
     <Breedte>56</Breedte>
     <Hoogte>127</Hoogte>
@@ -49865,6 +50334,8 @@
     <Gtin>733739102829</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>18.5000</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>63</Diepte>
     <Breedte>63</Breedte>
     <Hoogte>123</Hoogte>
@@ -50099,6 +50570,8 @@
     <Gtin>733739102249</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>15.5000</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -50201,6 +50674,8 @@
     <Gtin>733739100634</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>18.5000</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>113</Hoogte>
@@ -50512,6 +50987,8 @@
     <Gtin>8717056143224</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>21.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -50581,6 +51058,8 @@
     <Gtin>8717056140902</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>7.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>45</Diepte>
     <Breedte>45</Breedte>
     <Hoogte>85</Hoogte>
@@ -50705,6 +51184,8 @@
     <Gtin>733739101198</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>18.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>105</Hoogte>
@@ -50829,6 +51310,8 @@
     <Gtin>733739100603</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>21.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>63</Diepte>
     <Breedte>63</Breedte>
     <Hoogte>113</Hoogte>
@@ -50997,6 +51480,8 @@
     <Gtin>733739102225</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>36.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>70</Diepte>
     <Breedte>70</Breedte>
     <Hoogte>154</Hoogte>
@@ -51165,6 +51650,8 @@
     <Gtin>733739102256</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>15.5000</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>106</Hoogte>
@@ -51300,6 +51787,8 @@
     <Gtin>733739101181</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>16.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>46</Diepte>
     <Breedte>46</Breedte>
     <Hoogte>89</Hoogte>
@@ -51424,6 +51913,8 @@
     <Gtin>733739100658</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>13.5000</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>47</Diepte>
     <Breedte>47</Breedte>
     <Hoogte>88</Hoogte>
@@ -51570,6 +52061,8 @@
     <Gtin>733739102836</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>15.5000</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>46</Diepte>
     <Breedte>46</Breedte>
     <Hoogte>87</Hoogte>
@@ -51694,6 +52187,8 @@
     <Gtin>8717056140841</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>24.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>55</Diepte>
     <Breedte>55</Breedte>
     <Hoogte>125</Hoogte>
@@ -51851,6 +52346,8 @@
     <Gtin>733739114440</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>27.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>48</Diepte>
     <Breedte>48</Breedte>
     <Hoogte>87</Hoogte>
@@ -51997,6 +52494,8 @@
     <Gtin>733739114129</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>43.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>48</Diepte>
     <Breedte>48</Breedte>
     <Hoogte>88</Hoogte>
@@ -52231,6 +52730,8 @@
     <Gtin>8717056141633</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>36.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>74</Diepte>
     <Breedte>74</Breedte>
     <Hoogte>111</Hoogte>
@@ -52476,6 +52977,8 @@
     <Gtin>8717056141510</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>19.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>104</Hoogte>
@@ -52776,6 +53279,8 @@
     <Gtin>8717056141503</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>17.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>59</Diepte>
     <Breedte>59</Breedte>
     <Hoogte>102</Hoogte>
@@ -52933,6 +53438,8 @@
     <Gtin>733739110961</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>46.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>64</Diepte>
     <Breedte>64</Breedte>
     <Hoogte>112</Hoogte>
@@ -53123,6 +53630,8 @@
     <Gtin>8717056143002</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>29.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -53401,6 +53910,8 @@
     <Gtin>733739160089</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>39.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -53580,6 +54091,8 @@
     <Gtin>733739160096</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>49.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -54023,6 +54536,8 @@
     <Gtin>733739160119</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>37.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -54246,6 +54761,8 @@
     <Gtin>733739160133</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>49.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -54469,6 +54986,8 @@
     <Gtin>733739160140</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>79.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -54692,6 +55211,8 @@
     <Gtin>733739160157</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>44.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -54926,6 +55447,8 @@
     <Gtin>733739160164</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>25.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -55072,6 +55595,8 @@
     <Gtin>733739160072</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>36.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -55207,6 +55732,8 @@
     <Gtin>733739160126</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>29.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -55433,10 +55960,7 @@
     <AllergenenBevatMogelijk></AllergenenBevatMogelijk>
     <AllergenenVrijVan>Tarwe, Gluten, Soja, Melk, Ei, Vis, Schaaldieren en  Noten</AllergenenVrijVan>
     <OnderscheidendVermogen></OnderscheidendVermogen>
-    <Zoektags>
-      <Zoektag>enzym</Zoektag>
-      <Zoektag>enzymen</Zoektag>
-    </Zoektags>
+    <Zoektags />
     <AfbeeldingUrl>https://images.vitortho.nl/rel/astercart/1440/84201.jpg</AfbeeldingUrl>
     <LabelUrlSmall>https://images.vitortho.nl/rel/labels/320/LBL84201.jpg</LabelUrlSmall>
     <LabelUrlMedium>https://images.vitortho.nl/rel/labels/1440/LBL84201.jpg</LabelUrlMedium>
@@ -55466,6 +55990,8 @@
     <Gtin>733739160171</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>21.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -55590,6 +56116,8 @@
     <Gtin>733739160324</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>25.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -55846,6 +56374,8 @@
     <Gtin>733739160355</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>59.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -56058,6 +56588,8 @@
     <Gtin>8717056143088</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>34.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -56127,6 +56659,8 @@
     <Gtin>733739160065</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>33.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -56361,6 +56895,8 @@
     <Gtin>733739160102</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>64.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -56507,6 +57043,8 @@
     <Gtin>8717056143149</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>19.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -56620,6 +57158,8 @@
     <Gtin>8717056143118</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>11.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>47</Diepte>
     <Breedte>47</Breedte>
     <Hoogte>87</Hoogte>
@@ -56766,6 +57306,8 @@
     <Gtin>8717056143156</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>29.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -56902,6 +57444,8 @@
     <Gtin>733739160348</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>34.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -57114,6 +57658,8 @@
     <Gtin>8717056143132</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>25.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -57271,6 +57817,8 @@
     <Gtin>8717056143262</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>22.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -57428,6 +57976,8 @@
     <Gtin>8717056143217</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>22.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -57563,6 +58113,8 @@
     <Gtin>8717056143187</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>24.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -57720,6 +58272,8 @@
     <Gtin>733739106599</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>59.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -57921,6 +58475,8 @@
     <Gtin>733739106582</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>54.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>60</Diepte>
     <Breedte>60</Breedte>
     <Hoogte>110</Hoogte>
@@ -58078,6 +58634,8 @@
     <Gtin>8717056143163</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>27.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -58246,6 +58804,8 @@
     <Gtin>733739106681</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>27.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -58392,6 +58952,8 @@
     <Gtin>8717056143293</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>24.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -58560,6 +59122,8 @@
     <Gtin>8717056143194</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>29.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -59124,6 +59688,8 @@
     <Gtin>8717056143200</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>54.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -59688,6 +60254,8 @@
     <Gtin>8717056143064</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>29.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>48</Diepte>
     <Breedte>48</Breedte>
     <Hoogte>102</Hoogte>
@@ -60043,6 +60611,8 @@
     <Gtin>8717056141732</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>39.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>93</Breedte>
     <Hoogte>59</Hoogte>
@@ -60409,6 +60979,8 @@
     <Gtin>8717056143095</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>12.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>104</Hoogte>
@@ -60522,6 +61094,8 @@
     <Gtin>8717056143125</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>29.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>69</Diepte>
     <Breedte>69</Breedte>
     <Hoogte>119</Hoogte>
@@ -60734,6 +61308,8 @@
     <Gtin>8717056143101</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>24.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>50</Diepte>
     <Breedte>50</Breedte>
     <Hoogte>104</Hoogte>
@@ -60880,6 +61456,8 @@
     <Gtin>8717056143170</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>22.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -61015,6 +61593,8 @@
     <Gtin>8717056143231</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>19.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -61194,6 +61774,8 @@
     <Gtin>8717056143286</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>19.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>45</Diepte>
     <Breedte>45</Breedte>
     <Hoogte>95</Hoogte>
@@ -61384,6 +61966,8 @@
     <Gtin>8717056143309</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>19.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -61508,6 +62092,8 @@
     <Gtin>8717056143323</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>24.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -61676,6 +62262,8 @@
     <Gtin>8717056143378</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>44.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -61822,6 +62410,8 @@
     <Gtin>8717056143354</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>24.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -61913,6 +62503,8 @@
     <Gtin>8717056143347</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>39.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -62017,6 +62609,8 @@ Bevat: mosterd.&lt;br /&gt;Bevat niet: tarwe, gluten, soja, melk, ei, vis, schaa
     <Gtin>8717056143316</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>14.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -62185,6 +62779,8 @@ Bevat: mosterd.&lt;br /&gt;Bevat niet: tarwe, gluten, soja, melk, ei, vis, schaa
     <Gtin>8717056143361</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>14.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -62309,6 +62905,8 @@ Bevat: mosterd.&lt;br /&gt;Bevat niet: tarwe, gluten, soja, melk, ei, vis, schaa
     <Gtin>8717056143385</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>19.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -62466,6 +63064,8 @@ Bevat: mosterd.&lt;br /&gt;Bevat niet: tarwe, gluten, soja, melk, ei, vis, schaa
     <Gtin>8717056143446</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>22.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -62612,6 +63212,8 @@ Bevat: mosterd.&lt;br /&gt;Bevat niet: tarwe, gluten, soja, melk, ei, vis, schaa
     <Gtin>733739106810</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>13.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -62747,6 +63349,8 @@ Bevat: mosterd.&lt;br /&gt;Bevat niet: tarwe, gluten, soja, melk, ei, vis, schaa
     <Gtin>733739106841</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>24.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -62871,6 +63475,8 @@ Bevat: mosterd.&lt;br /&gt;Bevat niet: tarwe, gluten, soja, melk, ei, vis, schaa
     <Gtin>733739106858</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>59.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -63050,6 +63656,8 @@ Bevat: mosterd.&lt;br /&gt;Bevat niet: tarwe, gluten, soja, melk, ei, vis, schaa
     <Gtin>733739106803</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>39.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -63240,6 +63848,8 @@ Bevat: mosterd.&lt;br /&gt;Bevat niet: tarwe, gluten, soja, melk, ei, vis, schaa
     <Gtin>733739106896</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>24.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -63430,6 +64040,8 @@ Bevat: mosterd.&lt;br /&gt;Bevat niet: tarwe, gluten, soja, melk, ei, vis, schaa
     <Gtin>733739106919</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>36.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -63543,6 +64155,8 @@ Bevat: mosterd.&lt;br /&gt;Bevat niet: tarwe, gluten, soja, melk, ei, vis, schaa
     <Gtin>8717056143408</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>27.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -63689,6 +64303,8 @@ Bevat: mosterd.&lt;br /&gt;Bevat niet: tarwe, gluten, soja, melk, ei, vis, schaa
     <Gtin>8717056143415</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>39.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -63912,6 +64528,8 @@ Bevat: mosterd.&lt;br /&gt;Bevat niet: tarwe, gluten, soja, melk, ei, vis, schaa
     <Gtin>733739106834</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>19.5000</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -64058,6 +64676,8 @@ Bevat: mosterd.&lt;br /&gt;Bevat niet: tarwe, gluten, soja, melk, ei, vis, schaa
     <Gtin>733739106865</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>26.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -64391,6 +65011,8 @@ Bevat: mosterd.&lt;br /&gt;Bevat niet: tarwe, gluten, soja, melk, ei, vis, schaa
     <Gtin>733739106872</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>79.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -64570,6 +65192,8 @@ Bevat: mosterd.&lt;br /&gt;Bevat niet: tarwe, gluten, soja, melk, ei, vis, schaa
     <Gtin>733739160553</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>29.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -64738,6 +65362,8 @@ Bevat: mosterd.&lt;br /&gt;Bevat niet: tarwe, gluten, soja, melk, ei, vis, schaa
     <Gtin>8717056143439</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>28.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -64895,6 +65521,8 @@ Bevat: mosterd.&lt;br /&gt;Bevat niet: tarwe, gluten, soja, melk, ei, vis, schaa
     <Gtin>733739161130</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>33.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -64964,6 +65592,8 @@ Bevat: mosterd.&lt;br /&gt;Bevat niet: tarwe, gluten, soja, melk, ei, vis, schaa
     <Gtin>8717056142586</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>29.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -65198,6 +65828,8 @@ Bevat: mosterd.&lt;br /&gt;Bevat niet: tarwe, gluten, soja, melk, ei, vis, schaa
     <Gtin>8717056143460</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>47.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -65311,6 +65943,8 @@ Bevat: mosterd.&lt;br /&gt;Bevat niet: tarwe, gluten, soja, melk, ei, vis, schaa
     <Gtin>733739161154</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>43.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -65468,6 +66102,8 @@ Bevat: mosterd.&lt;br /&gt;Bevat niet: tarwe, gluten, soja, melk, ei, vis, schaa
     <Gtin>733739161147</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>27.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
@@ -65603,6 +66239,8 @@ Bevat: mosterd.&lt;br /&gt;Bevat niet: tarwe, gluten, soja, melk, ei, vis, schaa
     <Gtin>8717056142579</Gtin>
     <NotificatieBE></NotificatieBE>
     <RetailPrijs>27.9500</RetailPrijs>
+    <BtwClass>L</BtwClass>
+    <BtwPct>0.0900</BtwPct>
     <Diepte>0</Diepte>
     <Breedte>0</Breedte>
     <Hoogte>0</Hoogte>
