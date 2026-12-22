@@ -41,7 +41,7 @@
         <IsComment>false</IsComment>
       </Samenstellingpositie>
     </Samenstellingspecificatie>
-    <IngedientenDeclaratie>Vitamine, Capsulewand (Hydroxypropylmethylcellulose), Rijstzetmeel.</IngedientenDeclaratie>
+    <IngedientenDeclaratie>Vitamine, Rijstebloem, Capsulewand (Hydroxypropylmethylcellulose), Rijstzetmeel, MCT-oliepoeder (kokosnoot).</IngedientenDeclaratie>
     <Ingredientenspecificatie>
       <Ingredientenpositie>
         <Naam>Vitamine</Naam>
@@ -55,7 +55,7 @@
         <IsComment>false</IsComment>
       </Ingredientenpositie>
       <Ingredientenpositie>
-        <Naam>Capsulewand</Naam>
+        <Naam>Rijstebloem</Naam>
         <Hoeveelheid></Hoeveelheid>
         <Info1></Info1>
         <Info2></Info2>
@@ -66,12 +66,23 @@
         <IsComment>false</IsComment>
       </Ingredientenpositie>
       <Ingredientenpositie>
-        <Naam>Hydroxypropylmethylcellulose</Naam>
+        <Naam>Capsulewand</Naam>
         <Hoeveelheid></Hoeveelheid>
         <Info1></Info1>
         <Info2></Info2>
         <AdhRdh></AdhRdh>
         <Toonvolgorde>3</Toonvolgorde>
+        <Indent>0</Indent>
+        <IsAllergeen>false</IsAllergeen>
+        <IsComment>false</IsComment>
+      </Ingredientenpositie>
+      <Ingredientenpositie>
+        <Naam>Hydroxypropylmethylcellulose</Naam>
+        <Hoeveelheid></Hoeveelheid>
+        <Info1></Info1>
+        <Info2></Info2>
+        <AdhRdh></AdhRdh>
+        <Toonvolgorde>4</Toonvolgorde>
         <Indent>1</Indent>
         <IsAllergeen>false</IsAllergeen>
         <IsComment>false</IsComment>
@@ -82,7 +93,18 @@
         <Info1></Info1>
         <Info2></Info2>
         <AdhRdh></AdhRdh>
-        <Toonvolgorde>4</Toonvolgorde>
+        <Toonvolgorde>5</Toonvolgorde>
+        <Indent>0</Indent>
+        <IsAllergeen>false</IsAllergeen>
+        <IsComment>false</IsComment>
+      </Ingredientenpositie>
+      <Ingredientenpositie>
+        <Naam>MCT-oliepoeder (kokosnoot)</Naam>
+        <Hoeveelheid></Hoeveelheid>
+        <Info1></Info1>
+        <Info2></Info2>
+        <AdhRdh></AdhRdh>
+        <Toonvolgorde>6</Toonvolgorde>
         <Indent>0</Indent>
         <IsAllergeen>false</IsAllergeen>
         <IsComment>false</IsComment>
@@ -23894,8 +23916,8 @@
     <CombiNr1>0</CombiNr1>
     <Combinr2>0</Combinr2>
     <CombinedDescriptionHtml></CombinedDescriptionHtml>
-    <VoorraadstatusCode>0</VoorraadstatusCode>
-    <VoorraadstatusToelichting>niet op voorraad</VoorraadstatusToelichting>
+    <VoorraadstatusCode>2</VoorraadstatusCode>
+    <VoorraadstatusToelichting>ruim op voorraad</VoorraadstatusToelichting>
   </Product>
   <Product>
     <Artikelnummer>9040</Artikelnummer>
@@ -39423,8 +39445,8 @@
     <CombiNr1>0</CombiNr1>
     <Combinr2>0</Combinr2>
     <CombinedDescriptionHtml></CombinedDescriptionHtml>
-    <VoorraadstatusCode>0</VoorraadstatusCode>
-    <VoorraadstatusToelichting>niet op voorraad</VoorraadstatusToelichting>
+    <VoorraadstatusCode>2</VoorraadstatusCode>
+    <VoorraadstatusToelichting>ruim op voorraad</VoorraadstatusToelichting>
   </Product>
   <Product>
     <Artikelnummer>8907</Artikelnummer>
