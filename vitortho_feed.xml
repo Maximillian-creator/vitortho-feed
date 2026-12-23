@@ -41,7 +41,7 @@
         <IsComment>false</IsComment>
       </Samenstellingpositie>
     </Samenstellingspecificatie>
-    <IngedientenDeclaratie>Vitamine, Rijstebloem, Capsulewand (Hydroxypropylmethylcellulose), Rijstzetmeel, MCT-oliepoeder (kokosnoot).</IngedientenDeclaratie>
+    <IngedientenDeclaratie>Vitamine, Vulstof (Rijstebloem), Capsulewand (Hydroxypropylmethylcellulose), Antiklontermiddel (Rijstzetmeel), MCT-oliepoeder (kokosnoot).</IngedientenDeclaratie>
     <Ingredientenspecificatie>
       <Ingredientenpositie>
         <Naam>Vitamine</Naam>
@@ -55,7 +55,7 @@
         <IsComment>false</IsComment>
       </Ingredientenpositie>
       <Ingredientenpositie>
-        <Naam>Rijstebloem</Naam>
+        <Naam>Vulstof</Naam>
         <Hoeveelheid></Hoeveelheid>
         <Info1></Info1>
         <Info2></Info2>
@@ -66,12 +66,23 @@
         <IsComment>false</IsComment>
       </Ingredientenpositie>
       <Ingredientenpositie>
-        <Naam>Capsulewand</Naam>
+        <Naam>Rijstebloem</Naam>
         <Hoeveelheid></Hoeveelheid>
         <Info1></Info1>
         <Info2></Info2>
         <AdhRdh></AdhRdh>
         <Toonvolgorde>3</Toonvolgorde>
+        <Indent>1</Indent>
+        <IsAllergeen>false</IsAllergeen>
+        <IsComment>false</IsComment>
+      </Ingredientenpositie>
+      <Ingredientenpositie>
+        <Naam>Capsulewand</Naam>
+        <Hoeveelheid></Hoeveelheid>
+        <Info1></Info1>
+        <Info2></Info2>
+        <AdhRdh></AdhRdh>
+        <Toonvolgorde>4</Toonvolgorde>
         <Indent>0</Indent>
         <IsAllergeen>false</IsAllergeen>
         <IsComment>false</IsComment>
@@ -82,8 +93,19 @@
         <Info1></Info1>
         <Info2></Info2>
         <AdhRdh></AdhRdh>
-        <Toonvolgorde>4</Toonvolgorde>
+        <Toonvolgorde>5</Toonvolgorde>
         <Indent>1</Indent>
+        <IsAllergeen>false</IsAllergeen>
+        <IsComment>false</IsComment>
+      </Ingredientenpositie>
+      <Ingredientenpositie>
+        <Naam>Antiklontermiddel</Naam>
+        <Hoeveelheid></Hoeveelheid>
+        <Info1></Info1>
+        <Info2></Info2>
+        <AdhRdh></AdhRdh>
+        <Toonvolgorde>6</Toonvolgorde>
+        <Indent>0</Indent>
         <IsAllergeen>false</IsAllergeen>
         <IsComment>false</IsComment>
       </Ingredientenpositie>
@@ -93,8 +115,8 @@
         <Info1></Info1>
         <Info2></Info2>
         <AdhRdh></AdhRdh>
-        <Toonvolgorde>5</Toonvolgorde>
-        <Indent>0</Indent>
+        <Toonvolgorde>7</Toonvolgorde>
+        <Indent>1</Indent>
         <IsAllergeen>false</IsAllergeen>
         <IsComment>false</IsComment>
       </Ingredientenpositie>
@@ -104,7 +126,7 @@
         <Info1></Info1>
         <Info2></Info2>
         <AdhRdh></AdhRdh>
-        <Toonvolgorde>6</Toonvolgorde>
+        <Toonvolgorde>8</Toonvolgorde>
         <Indent>0</Indent>
         <IsAllergeen>false</IsAllergeen>
         <IsComment>false</IsComment>
@@ -12878,8 +12900,8 @@
     <CombiNr1>0</CombiNr1>
     <Combinr2>0</Combinr2>
     <CombinedDescriptionHtml></CombinedDescriptionHtml>
-    <VoorraadstatusCode>1</VoorraadstatusCode>
-    <VoorraadstatusToelichting>beperkt op voorraad</VoorraadstatusToelichting>
+    <VoorraadstatusCode>2</VoorraadstatusCode>
+    <VoorraadstatusToelichting>ruim op voorraad</VoorraadstatusToelichting>
   </Product>
   <Product>
     <Artikelnummer>9045</Artikelnummer>
@@ -13229,8 +13251,8 @@
     <CombiNr1>0</CombiNr1>
     <Combinr2>0</Combinr2>
     <CombinedDescriptionHtml></CombinedDescriptionHtml>
-    <VoorraadstatusCode>0</VoorraadstatusCode>
-    <VoorraadstatusToelichting>niet op voorraad</VoorraadstatusToelichting>
+    <VoorraadstatusCode>2</VoorraadstatusCode>
+    <VoorraadstatusToelichting>ruim op voorraad</VoorraadstatusToelichting>
   </Product>
   <Product>
     <Artikelnummer>9065</Artikelnummer>
@@ -24404,8 +24426,8 @@
     <CombiNr1>0</CombiNr1>
     <Combinr2>0</Combinr2>
     <CombinedDescriptionHtml></CombinedDescriptionHtml>
-    <VoorraadstatusCode>0</VoorraadstatusCode>
-    <VoorraadstatusToelichting>niet op voorraad</VoorraadstatusToelichting>
+    <VoorraadstatusCode>2</VoorraadstatusCode>
+    <VoorraadstatusToelichting>ruim op voorraad</VoorraadstatusToelichting>
   </Product>
   <Product>
     <Artikelnummer>2405</Artikelnummer>
@@ -58476,8 +58498,8 @@
     <CombiNr1>0</CombiNr1>
     <Combinr2>0</Combinr2>
     <CombinedDescriptionHtml></CombinedDescriptionHtml>
-    <VoorraadstatusCode>1</VoorraadstatusCode>
-    <VoorraadstatusToelichting>beperkt op voorraad</VoorraadstatusToelichting>
+    <VoorraadstatusCode>2</VoorraadstatusCode>
+    <VoorraadstatusToelichting>ruim op voorraad</VoorraadstatusToelichting>
   </Product>
   <Product>
     <Artikelnummer>6520</Artikelnummer>
@@ -65012,8 +65034,8 @@ Bevat: mosterd.&lt;br /&gt;Bevat niet: tarwe, gluten, soja, melk, ei, vis, schaa
     <CombiNr1>0</CombiNr1>
     <Combinr2>0</Combinr2>
     <CombinedDescriptionHtml></CombinedDescriptionHtml>
-    <VoorraadstatusCode>0</VoorraadstatusCode>
-    <VoorraadstatusToelichting>niet op voorraad</VoorraadstatusToelichting>
+    <VoorraadstatusCode>2</VoorraadstatusCode>
+    <VoorraadstatusToelichting>ruim op voorraad</VoorraadstatusToelichting>
   </Product>
   <Product>
     <Artikelnummer>89941</Artikelnummer>
@@ -65593,8 +65615,8 @@ Bevat: mosterd.&lt;br /&gt;Bevat niet: tarwe, gluten, soja, melk, ei, vis, schaa
     <CombiNr1>0</CombiNr1>
     <Combinr2>0</Combinr2>
     <CombinedDescriptionHtml></CombinedDescriptionHtml>
-    <VoorraadstatusCode>0</VoorraadstatusCode>
-    <VoorraadstatusToelichting>niet op voorraad</VoorraadstatusToelichting>
+    <VoorraadstatusCode>2</VoorraadstatusCode>
+    <VoorraadstatusToelichting>ruim op voorraad</VoorraadstatusToelichting>
   </Product>
   <Product>
     <Artikelnummer>8942</Artikelnummer>
