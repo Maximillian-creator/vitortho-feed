@@ -4126,7 +4126,7 @@
     <Omdoos>96</Omdoos>
     <Overdoos>0</Overdoos>
     <Pallet>0</Pallet>
-    <Samenstelling>Vitamine B1 (thiamine HCl) 50 mg (4545%RI), Vitamine B2 (riboflavine) 50 mg (3571%RI), Vitamine B3 (niacinamide) 50 mg NE (313%RI), Vitamine B5 (D-calciumpantothenaat) 50 mg (833%RI), Vitamine B6 (pyridoxaal-5'-fosfaat) 20 mg (1428%RI), Foliumzuur (pteroylmonoglutaminezuur) 400 μg (200%RI), Vitamine B12 (cyanocobalamine) 50 μg (2000%RI), PABA (para-aminobenzoëzuur) 25 mg, Biotine 50 μg (100%RI), Choline (bitartraat) 25 mg, Inositol 25 mg</Samenstelling>
+    <Samenstelling>Vitamine B1 (thiamine HCl) 50 mg (4545%RI), Vitamine B2 (riboflavine) 50 mg (3571%RI), Vitamine B3 (niacinamide) 50 mg NE (313%RI), Vitamine B5 (D-calciumpantothenaat) 50 mg (833%RI), Vitamine B6 (pyridoxaal-5'-fosfaat) 20 mg (1428%RI), Foliumzuur (pteroylmonoglutaminezuur) 400 μg (200%RI), Vitamine B12 (cyanocobalamine) 50 μg (2000%RI), Vitamine B12 (methylcobalamine, 5'-deoxyadenosylcobalamine) , PABA (para-aminobenzoëzuur) 25 mg, Biotine 50 μg (100%RI), Choline (bitartraat) 25 mg, Inositol 25 mg</Samenstelling>
     <Samenstellingspecificatie>
       <Samenstellingpositie>
         <Naam>Vitamine B1 (thiamine HCl)</Naam>
@@ -4206,12 +4206,23 @@
         <IsComment>false</IsComment>
       </Samenstellingpositie>
       <Samenstellingpositie>
+        <Naam>Vitamine B12 (methylcobalamine, 5'-deoxyadenosylcobalamine)</Naam>
+        <Hoeveelheid></Hoeveelheid>
+        <Info1></Info1>
+        <Info2></Info2>
+        <AdhRdh></AdhRdh>
+        <Toonvolgorde>8</Toonvolgorde>
+        <Indent>0</Indent>
+        <IsAllergeen>false</IsAllergeen>
+        <IsComment>false</IsComment>
+      </Samenstellingpositie>
+      <Samenstellingpositie>
         <Naam>PABA (para-aminobenzoëzuur)</Naam>
         <Hoeveelheid>25 mg</Hoeveelheid>
         <Info1></Info1>
         <Info2></Info2>
         <AdhRdh></AdhRdh>
-        <Toonvolgorde>8</Toonvolgorde>
+        <Toonvolgorde>9</Toonvolgorde>
         <Indent>0</Indent>
         <IsAllergeen>false</IsAllergeen>
         <IsComment>false</IsComment>
@@ -4222,7 +4233,7 @@
         <Info1></Info1>
         <Info2></Info2>
         <AdhRdh>100</AdhRdh>
-        <Toonvolgorde>9</Toonvolgorde>
+        <Toonvolgorde>10</Toonvolgorde>
         <Indent>0</Indent>
         <IsAllergeen>false</IsAllergeen>
         <IsComment>false</IsComment>
@@ -4233,7 +4244,7 @@
         <Info1></Info1>
         <Info2></Info2>
         <AdhRdh></AdhRdh>
-        <Toonvolgorde>10</Toonvolgorde>
+        <Toonvolgorde>11</Toonvolgorde>
         <Indent>0</Indent>
         <IsAllergeen>false</IsAllergeen>
         <IsComment>false</IsComment>
@@ -4244,7 +4255,7 @@
         <Info1></Info1>
         <Info2></Info2>
         <AdhRdh></AdhRdh>
-        <Toonvolgorde>11</Toonvolgorde>
+        <Toonvolgorde>12</Toonvolgorde>
         <Indent>0</Indent>
         <IsAllergeen>false</IsAllergeen>
         <IsComment>false</IsComment>
